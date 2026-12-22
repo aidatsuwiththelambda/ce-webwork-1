@@ -1,0 +1,160 @@
+body {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+.header {
+    width: 100%;
+    height: 200px;
+    background-image: url('resources/banner.jpeg'); /* banner here idiot */
+    background-repeat: repeat; /* no-repeat */
+    background-position: center;
+    /*background-size: cover; */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header img {
+    max-height: 180px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #F7941D;
+}
+
+a:visited {
+    color: #F7941D;
+}
+
+h1 {
+    background-color: #f37b21;
+    color: #0e0e0e;
+    text-align: center;
+    font-size: 25px;
+}
+
+h2 {
+    font-weight: 100;
+    font-size: 20px;
+}
+
+.page {
+    max-width: 1500px;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.column1 {
+    width: 300px;
+    /*background-color: */
+}
+
+.column2 {
+    justify-content: center;
+    width: 855px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.pic {
+    width: 300px;
+}
+
+.picbox audio {
+    width: 100%;
+    display: block;
+    margin-top: 5px;
+}
+
+.content {
+    width: 535px;
+}
+
+.quote {
+    background-color: #653f10;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+}
+
+.links {
+    margin-top: 20px;
+}
+
+.column2a {
+    margin-top: 20px;
+}
+
+.column3 {
+    width: 300px;
+}
+
+.side {
+    display: block;
+    width: 300px;
+    margin-top: 10px;
+}
+
+.cal {
+    width: 200px;
+    height: 200px;
+    border: none;
+}
+
+@media (max-width: 900px) {
+    .projects {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
+
+.projects {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.projects img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.projects h1,p {
+    grid-column: 1 / -1;
+}
+
+.projects a p {
+    font-style: italic;
+    text-align: center;
+    color: #c4c4c4;
+}
+
+.footer {
+    text-align: center;
+    font-style: italic;
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 20px;
+}
